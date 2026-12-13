@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sreeram's Pond :: Sreeram Sandrapati</title>
+  <meta name="description" content="Sreeram Sandrapati, AI engineer building AI agent infrastructure and security. Explore a 3D beaver pond, step into the retro Lodge, or go straight to the portfolio.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="river.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <!-- loading splash -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader__card">
+      <img class="loader__beaver" src="favicon.svg" alt="" width="84" height="84">
+      <p class="loader__title">Loading Sreeram's Pond…</p>
+      <div class="loader__bar"><span id="loaderFill"></span></div>
+      <p class="loader__msg" id="loaderMsg">Gathering twigs…</p>
+    </div>
+  </div>
+
+  <!-- explore mode toolbar -->
+  <div class="explorebar" id="exploreBar">
+    <p class="explorebar__tip"><span class="tip-mouse">Drag to look around · scroll to zoom · click the lodge to dive in</span><span class="tip-touch">Drag to look around · tap the lodge to dive in</span></p>
+    <div class="explorebar__btns">
+      <a class="gbtn gbtn--grey" href="index.html">← Home</a>
+      <button class="gbtn gbtn--lime" id="btnDive2" type="button">🦫 Enter the Lodge</button>
+      <a class="gbtn gbtn--blue" href="portfolio.html">💼 Portfolio</a>
+    </div>
+  </div>
+
+  <!-- dive overlay: underwater tint, then the warm glow of the lodge -->
+  <div class="portal" id="portal" aria-hidden="true">
+    <div class="portal__card">
+      <img src="favicon.svg" alt="" width="64" height="64">
+      <p>Entering the Lodge…</p>
+      <div class="loader__bar"><span id="portalFill"></span></div>
+    </div>
+  </div>
+  <button class="skip-dive" id="skipDive" type="button" hidden>Skip ▸</button>
+
+  <button class="pixel-toggle" id="btnPixel" type="button" aria-pressed="true" title="Toggle chunky retro pixels">PS1 pixels: on</button>
+
+  <noscript>
+    <div class="intro" style="display:grid"><div class="intro__card"><h1>Sreeram Sandrapati</h1><p>AI Engineer</p><p>The 3D pond needs JavaScript. <a href="lodge.html">Enter the Lodge</a> · <a href="portfolio.html">Portfolio</a> · <a href="index.html">Home</a></p></div></div>
+  </noscript>
+
+  <script type="module" src="river.js"></script>
+</body>
+</html>

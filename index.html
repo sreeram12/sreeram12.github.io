@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sreeram Sandrapati · AI Engineer</title>
+  <meta name="description" content="Sreeram Sandrapati, AI engineer who builds agentic systems and resilient platforms.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #fafbfc; --ink: #16202b; --muted: #5b6876; --line: #dfe5eb; --card: #fff; --accent: #1f6aa5;
+      --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0d1117; --ink: #e6edf3; --muted: #9aa7b4; --line: #26303c; --card: #131a23; --accent: #5aa9e6; }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--font);
+      display: grid; place-items: center; padding: 32px 20px; -webkit-font-smoothing: antialiased;
+    }
+    main { width: min(720px, 100%); text-align: center; }
+    h1 { font-size: clamp(36px, 7vw, 60px); line-height: 1.05; letter-spacing: -.03em; margin: 0 0 10px; }
+    .role { color: var(--muted); font-size: clamp(16px, 2.4vw, 19px); margin: 0 0 44px; }
+    .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .choices a {
+      display: block; padding: 20px 16px; border-radius: 12px;
+      background: var(--card); border: 1px solid var(--line); color: var(--ink);
+      text-decoration: none; font-weight: 600; font-size: 16px;
+      transition: border-color .15s, transform .15s, box-shadow .15s;
+    }
+    .choices a:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+    .choices a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .choices span { display: block; color: var(--accent); font-size: 13px; font-weight: 500; margin-top: 4px; }
+    .links { margin-top: 36px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; font-size: 14px; }
+    .links a { color: var(--muted); text-decoration: none; }
+    .links a:hover { color: var(--ink); }
+    @media (max-width: 560px) { .choices { grid-template-columns: 1fr; } .role { margin-bottom: 32px; } }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sreeram Sandrapati</h1>
+    <p class="role">AI Engineer · Agentic systems &amp; resilient platforms</p>
+    <nav class="choices" aria-label="Choose a version of the site">
+      <a href="pond.html">Explore the Pond<span>→</span></a>
+      <a href="lodge.html">Enter the Lodge<span>→</span></a>
+      <a href="portfolio.html">Portfolio<span>→</span></a>
+    </nav>
+    <p class="links">
+      <a href="Sreeram_Sandrapati_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="https://github.com/sreeram12" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ssandrapati477" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:ssandrapati477@gmail.com">Email</a>
+    </p>
+  </main>
+</body>
+</html>

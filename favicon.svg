@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="f" cx="42%" cy="32%" r="72%">
+      <stop offset="0" stop-color="#b97a43"/>
+      <stop offset="1" stop-color="#6e4020"/>
+    </radialGradient>
+    <pattern id="x" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0H4M0 0V4" stroke="#2c1a10" stroke-width=".9" opacity=".55"/>
+    </pattern>
+  </defs>
+  <!-- flat paddle tail, the giveaway -->
+  <g transform="rotate(-28 50 50)">
+    <ellipse cx="50" cy="52" rx="9" ry="12.5" fill="#4a2c18"/>
+    <ellipse cx="50" cy="52" rx="9" ry="12.5" fill="url(#x)"/>
+  </g>
+  <!-- small ears set low on the sides -->
+  <circle cx="12.5" cy="22" r="4.2" fill="#6e4020"/>
+  <circle cx="51.5" cy="22" r="4.2" fill="#6e4020"/>
+  <circle cx="12.5" cy="22" r="2" fill="#3a2214"/>
+  <circle cx="51.5" cy="22" r="2" fill="#3a2214"/>
+  <!-- head: wider at the cheeks -->
+  <path d="M32 9C45 9 53 18 53 31c0 12-8 22-21 22S11 43 11 31C11 18 19 9 32 9Z" fill="url(#f)"/>
+  <!-- eyes -->
+  <circle cx="23.5" cy="27" r="3.2" fill="#1e120a"/>
+  <circle cx="40.5" cy="27" r="3.2" fill="#1e120a"/>
+  <circle cx="24.6" cy="26" r="1.1" fill="#fff"/>
+  <circle cx="41.6" cy="26" r="1.1" fill="#fff"/>
+  <!-- puffy cheeks / muzzle -->
+  <circle cx="26.5" cy="38" r="7.5" fill="#e8c9a0"/>
+  <circle cx="37.5" cy="38" r="7.5" fill="#e8c9a0"/>
+  <!-- wide nose -->
+  <path d="M26.5 33.2c0-2 2.6-3 5.5-3s5.5 1 5.5 3c0 1.9-2.6 3.3-5.5 3.3s-5.5-1.4-5.5-3.3Z" fill="#2b1a0e"/>
+  <!-- whiskers -->
+  <g stroke="#7a5233" stroke-width="1" stroke-linecap="round" opacity=".8">
+    <path d="M20 38h-6M20 40.5l-5.5 2"/>
+    <path d="M44 38h6M44 40.5l5.5 2"/>
+  </g>
+  <!-- big orange buck teeth -->
+  <rect x="27.6" y="41.5" width="8.8" height="10.5" rx="1.8" fill="#f2a43a" stroke="#b9711a" stroke-width="1"/>
+  <path d="M32 41.8v10" stroke="#b9711a" stroke-width="1"/>
+</svg>

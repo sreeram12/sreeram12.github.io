@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sreeram's Lodge :: Sreeram Sandrapati, AI Engineer</title>
+  <meta name="description" content="Sreeram Sandrapati, AI engineer building AI agent infrastructure and security. Projects, experience and resume.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // apply the saved layout and note whether we just dove in from the pond, before first paint
+    (function () {
+      try {
+        var t = localStorage.getItem('lodge-theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (location.hash === '#from-pond' && !calm) document.documentElement.classList.add('arriving');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- arrival from the pond: warm lodge light fades away, bubbles drift up -->
+  <div class="arrive" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="logo" href="#top" aria-label="Sreeram's Lodge, home">
+        <span class="logo__mark" aria-hidden="true"><img src="favicon.svg" alt="" width="44" height="44"></span>
+        <span class="logo__text">Sreeram's<em>Lodge</em></span>
+        <span class="badge-beta">beaver approved</span>
+      </a>
+      <nav class="tabs" aria-label="Sections">
+        <a href="index.html">Home</a>
+        <a href="#top3">Projects</a>
+        <a href="#logpile">Log Pile</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#guestbook">Guestbook</a>
+        <a class="tab--alt" href="pond.html" title="The 3D pond">🌊 Pond</a>
+        <a class="tab--alt" href="portfolio.html">Portfolio</a>
+      </nav>
+      <label class="layout-pick">
+        <span>Change layout:</span>
+        <select id="themePick">
+          <option value="river">🌊 Classic River</option>
+          <option value="sunset">🌅 Sunset</option>
+          <option value="night">🌙 Night Lodge</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <div class="wrap page" id="top">
+    <main id="main" class="layout">
+
+      <!-- ============ LEFT COLUMN ============ -->
+      <aside class="col-left">
+
+        <section class="box box--wood profile">
+          <h1 class="profile__name">Sreeram Sandrapati</h1>
+
+          <div class="profile__row">
+            <button class="beaver" id="beaver" type="button" aria-label="Pat the beaver mascot (it slaps its tail)">
+              <svg viewBox="0 0 240 250" role="img" aria-hidden="true">
+                <defs>
+                  <radialGradient id="fur" cx="38%" cy="28%" r="80%">
+                    <stop offset="0" stop-color="#cf9658"/>
+                    <stop offset=".6" stop-color="#a86a37"/>
+                    <stop offset="1" stop-color="#7a4622"/>
+                  </radialGradient>
+                  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <rect width="9" height="9" fill="#5b3820"/>
+                    <path d="M0 0h9M0 0v9" stroke="#432814" stroke-width="2"/>
+                  </pattern>
+                </defs>
+
+                <!-- tail -->
+                <g id="tail" class="beaver__tail">
+                  <ellipse cx="196" cy="206" rx="36" ry="19" transform="rotate(-28 196 206)" fill="url(#hatch)"/>
+                  <ellipse cx="190" cy="198" rx="20" ry="5" transform="rotate(-28 196 206)" fill="#fff" opacity=".15"/>
+                </g>
+
+                <!-- feet -->
+                <ellipse cx="90" cy="230" rx="20" ry="9" fill="#5a341a"/>
+                <ellipse cx="150" cy="230" rx="20" ry="9" fill="#5a341a"/>
+
+                <!-- body -->
+                <ellipse cx="120" cy="178" rx="60" ry="56" fill="url(#fur)"/>
+                <ellipse cx="120" cy="190" rx="37" ry="37" fill="#f2d3ae"/>
+
+                <!-- twig -->
+                <g transform="rotate(-10 120 172)">
+                  <rect x="62" y="166" width="118" height="10" rx="5" fill="#8c6a3f"/>
+                  <ellipse cx="184" cy="164" rx="11" ry="6" transform="rotate(-30 184 164)" fill="#7cc242"/>
+                  <ellipse cx="176" cy="160" rx="3" ry="1.4" fill="#fff" opacity=".5"/>
+                </g>
+                <circle cx="95" cy="174" r="11" fill="#8a5530"/>
+                <circle cx="146" cy="166" r="11" fill="#8a5530"/>
+
+                <!-- ears -->
+                <circle cx="75" cy="52" r="15" fill="#8a5530"/>
+                <circle cx="165" cy="52" r="15" fill="#8a5530"/>
+                <circle cx="75" cy="52" r="7.5" fill="#e9a98f"/>
+                <circle cx="165" cy="52" r="7.5" fill="#e9a98f"/>
+
+                <!-- head -->
+                <circle cx="120" cy="96" r="56" fill="url(#fur)"/>
+                <ellipse cx="102" cy="62" rx="26" ry="11" fill="#fff" opacity=".3"/>
+
+                <!-- eyes -->
+                <g class="beaver__eyes">
+                  <circle cx="99" cy="89" r="9.5" fill="#2b1a0e"/>
+                  <circle cx="141" cy="89" r="9.5" fill="#2b1a0e"/>
+                  <circle cx="102.5" cy="85.5" r="3.4" fill="#fff"/>
+                  <circle cx="144.5" cy="85.5" r="3.4" fill="#fff"/>
+                  <circle cx="96" cy="93" r="1.5" fill="#fff"/>
+                  <circle cx="138" cy="93" r="1.5" fill="#fff"/>
+                </g>
+
+                <!-- cheeks -->
+                <ellipse cx="80" cy="112" rx="10" ry="6" fill="#ff8f8f" opacity=".5"/>
+                <ellipse cx="160" cy="112" rx="10" ry="6" fill="#ff8f8f" opacity=".5"/>
+
+                <!-- muzzle, nose, mouth, teeth -->
+                <ellipse cx="120" cy="117" rx="28" ry="19" fill="#f5dcbf"/>
+                <circle cx="104" cy="118" r="1.6" fill="#b88a64"/>
+                <circle cx="100" cy="124" r="1.6" fill="#b88a64"/>
+                <circle cx="136" cy="118" r="1.6" fill="#b88a64"/>
+                <circle cx="140" cy="124" r="1.6" fill="#b88a64"/>
+                <ellipse cx="120" cy="105" rx="10.5" ry="7.5" fill="#3a2214"/>
+                <ellipse cx="116.5" cy="102" rx="3.4" ry="1.8" fill="#fff" opacity=".7"/>
+                <path d="M120 112v6m0 0q-7 6-12 1m12-1q7 6 12 1" stroke="#3a2214" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <rect x="111.5" y="119" width="8.5" height="12" rx="2" fill="#fff" stroke="#d8c3a8" stroke-width="1"/>
+                <rect x="120" y="119" width="8.5" height="12" rx="2" fill="#fff" stroke="#d8c3a8" stroke-width="1"/>
+              </svg>
+              <span class="beaver__splash" aria-hidden="true">*slap!*</span>
+              <span class="drops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </button>
+
+            <div class="profile__meta">
+              <p class="status">"building dams 🦫 and AI agent gateways"</p>
+              <p>AI Engineer</p>
+              <p>UC Davis '23</p>
+              <p class="quick"><a class="gbtn gbtn--lime" href="Sreeram_Sandrapati_Resume.pdf" target="_blank" rel="noopener">📄 Resume</a> <a class="gbtn gbtn--blue" href="#contact">✉️ Contact</a></p>
+            </div>
+          </div>
+
+          <dl class="details">
+            <dt>Mood:</dt><dd>shipping 🚢</dd>
+            <dt>Here for:</dt><dd>Building, Networking</dd>
+            <dt>Occupation:</dt><dd>AI Engineer @ TrustLogix</dd>
+            <dt>Education:</dt><dd>B.S. Computer Science, UC Davis</dd>
+            <dt>Fav animal:</dt><dd>Beaver (obviously)</dd>
+          </dl>
+
+          <div class="dammeter" id="dammeter">
+            <p class="dammeter__label">Dam-o-meter <span id="damCount">0/5</span></p>
+            <div class="dammeter__logs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="dammeter__hint" id="damHint">psst… pat the beaver to help build the dam</p>
+          </div>
+        </section>
+
+        <section class="box box--wood" id="skills" aria-labelledby="skills-h">
+          <h2 class="box__head" id="skills-h">Skills</h2>
+          <div class="skillset">
+            <h3>🤖 AI &amp; agents</h3>
+            <p class="pills"><span class="hot">AI Agents</span><span class="hot">MCP</span><span>FastMCP</span><span>LangChain</span><span>Google ADK</span><span>DeepEval</span><span>Claude Code</span></p>
+            <h3>🔒 Security</h3>
+            <p class="pills"><span class="hot">OPA / Rego</span><span class="hot">AI Agent Gateways</span><span>RBAC</span></p>
+            <h3>💻 Languages</h3>
+            <p class="pills"><span class="hot">Python</span><span class="hot">Java</span><span>C#</span><span>Go</span><span>Rust</span><span>SQL</span><span>TypeScript</span></p>
+            <h3>☁️ Platforms</h3>
+            <p class="pills"><span>Spring Boot</span><span>FastAPI</span><span>.NET</span><span>AWS</span><span>GCP</span><span>Snowflake</span><span>Spark</span><span>React</span></p>
+          </div>
+        </section>
+
+        <section class="box box--wood" id="contact" aria-labelledby="contact-h">
+          <h2 class="box__head" id="contact-h">Contacting Sreeram</h2>
+          <div class="contact-grid">
+            <a class="gbtn gbtn--blue" href="mailto:ssandrapati477@gmail.com">✉️ Send Message</a>
+            <a class="gbtn gbtn--blue" href="https://www.linkedin.com/in/ssandrapati477" target="_blank" rel="noopener">➕ Add to Network</a>
+            <a class="gbtn gbtn--lime" href="Sreeram_Sandrapati_Resume.pdf" target="_blank" rel="noopener">📄 View Resume</a>
+            <a class="gbtn gbtn--blue" href="https://github.com/sreeram12" target="_blank" rel="noopener">💾 Browse Code</a>
+          </div>
+        </section>
+
+        <section class="box box--wood" id="certs" aria-labelledby="edu-h">
+          <h2 class="box__head" id="edu-h">School &amp; Certs</h2>
+          <ul class="plain">
+            <li><strong>University of California, Davis</strong><br>B.S. Computer Science · 2019–2023</li>
+            <li><strong>Google Cloud</strong><br>Professional Data Engineer</li>
+            <li><strong>AWS</strong><br>Data Engineer, Associate</li>
+          </ul>
+        </section>
+
+        <section class="box box--blue" id="guestbook" aria-labelledby="gb-h">
+          <h2 class="box__head" id="gb-h">Gnaw-on-this Guestbook</h2>
+          <p class="gb__bar"><span class="gb__count">2 of 2 comments (all from beavers)</span><a class="gbtn gbtn--lime" id="gbSign" href="mailto:ssandrapati477@gmail.com?subject=Signing%20your%20guestbook">✍️ Sign my guestbook</a></p>
+          <div class="gb__grid">
+            <div class="comment">
+              <div class="comment__who"><span class="comment__pic" aria-hidden="true">🦫</span>Bucky B.</div>
+              <div class="comment__body">
+                <p class="comment__date">Dec 12, 2026 · 4:20 PM</p>
+                <p>ur lodge is way cozier than mine!!! thx 4 the add :)</p>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="comment__who"><span class="comment__pic" aria-hidden="true">🪵</span>Justin Beaver</div>
+              <div class="comment__body">
+                <p class="comment__date">Dec 11, 2026 · 11:02 PM</p>
+                <p>the sun scout map is sooo cool. sf has zero rivers (rude) but i found a sunny log by mission creek. 10/10 would gnaw again</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="box box--counter" aria-label="Visitor counter">
+          <p>You are beaver visitor</p>
+          <p class="counter" id="counter" aria-live="polite">0004271</p>
+          <p class="counter__since">since 2006 (not really)</p>
+        </section>
+      </aside>
+
+      <!-- ============ RIGHT COLUMN ============ -->
+      <div class="col-right">
+
+        <section class="box box--blue" aria-labelledby="blurbs-h">
+          <h2 class="box__head" id="blurbs-h">About Me</h2>
+          <p class="lead">Hey! I'm Sreeram, an <strong>AI engineer</strong> who works with <strong>AI agents</strong> and builds <strong>agentic systems</strong>: agents that call real tools, touch real data, and have to get it right every time.</p>
+          <p>I love tackling <strong>hard problems</strong> and building <strong>resilient platforms</strong>. At TrustLogix I'm leading Trust AI, where I architected an AI Agent Gateway and identity-aware authorization (OPA/Rego) so enterprises can let agents work across MCP servers, apps and data without losing control.</p>
+        </section>
+
+        <section class="box box--blue" id="top3" aria-labelledby="top3-h">
+          <h2 class="box__head" id="top3-h">Selected Projects</h2>
+          <div class="starburst" aria-hidden="true"><span>DAM<br>GOOD!</span></div>
+
+          <div class="top3">
+            <article class="proj">
+              <span class="tip" aria-hidden="true">Click to launch ▸ flarelens.vercel.app</span>
+              <a class="proj__shot" href="https://flarelens.vercel.app" target="_blank" rel="noopener">
+                <img src="img/flarelens.jpg" width="800" height="450" alt="FlareLens dashboard: a stability score and health domains on a dark theme" loading="lazy">
+              </a>
+              <h3 class="proj__name">FlareLens</h3>
+              <p class="proj__line">A voice-first health companion for people living with Crohn's &amp; IBD.</p>
+              <ul class="proj__facts">
+                <li>Talk, snap or type to log</li>
+                <li>Medical-records sync (FHIR)</li>
+                <li>Doctor-ready reports</li>
+              </ul>
+              <p class="chips"><span>Next.js 16</span><span>Grok</span><span>AI Gateway</span><span>Neon</span></p>
+              <div class="proj__btns">
+                <a class="gbtn gbtn--lime" href="https://flarelens.vercel.app" target="_blank" rel="noopener">Try it live ▸</a>
+                <a class="gbtn gbtn--grey" href="https://github.com/sreeram12/FlareLens" target="_blank" rel="noopener">Source</a>
+              </div>
+            </article>
+
+            <article class="proj">
+              <span class="tip" aria-hidden="true">Click to launch ▸ valayam.vercel.app</span>
+              <a class="proj__shot" href="https://valayam.vercel.app" target="_blank" rel="noopener">
+                <img src="img/valayam.jpg" width="800" height="450" alt="Valayam app: a loop route planner over a map of San Francisco" loading="lazy">
+              </a>
+              <h3 class="proj__name">Valayam</h3>
+              <p class="proj__line">Plan a loop around a city in the time you have, and get back on time.</p>
+              <ul class="proj__facts">
+                <li>18 cities · 8 languages</li>
+                <li>Real hills, weather &amp; opening hours</li>
+                <li>Runs fully in the browser</li>
+              </ul>
+              <p class="chips"><span>React</span><span>TypeScript</span><span>MapLibre</span><span>OSRM</span></p>
+              <div class="proj__btns">
+                <a class="gbtn gbtn--lime" href="https://valayam.vercel.app" target="_blank" rel="noopener">Try it live ▸</a>
+                <a class="gbtn gbtn--grey" href="https://github.com/sreeram12/Valayam" target="_blank" rel="noopener">Source</a>
+              </div>
+            </article>
+
+            <article class="proj">
+              <span class="tip" aria-hidden="true">Click to launch ▸ sfsunsetfinder.com</span>
+              <a class="proj__shot" href="https://www.sfsunsetfinder.com" target="_blank" rel="noopener">
+                <img src="img/sunscout.jpg" width="800" height="450" alt="Sun Scout SF: a dark 3D map of San Francisco dotted with scored sun spots" loading="lazy">
+              </a>
+              <h3 class="proj__name">Sun Scout SF</h3>
+              <p class="proj__line">Ranks 600+ San Francisco cafes, bars and parks by how good their sun view is, right now.</p>
+              <ul class="proj__facts">
+                <li>Ray-casts each spot toward the sun</li>
+                <li>Buildings, terrain &amp; live fog forecast</li>
+                <li>3D map with a time slider</li>
+              </ul>
+              <p class="chips"><span>React</span><span>Mapbox GL</span><span>Turf.js</span><span>SunCalc</span></p>
+              <div class="proj__btns">
+                <a class="gbtn gbtn--lime" href="https://www.sfsunsetfinder.com" target="_blank" rel="noopener">Try it live ▸</a>
+                <a class="gbtn gbtn--grey" href="https://github.com/sreeram12/sf-sunset-finder" target="_blank" rel="noopener">Source</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="box box--blue" id="logpile" aria-labelledby="log-h">
+          <h2 class="box__head" id="log-h">The Log Pile <small>(experience)</small></h2>
+          <p class="log__bar"><button type="button" class="gbtn gbtn--grey log__toggle" id="logToggle" aria-pressed="false">Expand all</button></p>
+
+          <details class="post" open>
+            <summary>
+              <span class="post__date">Jan 2025 – Present</span>
+              <span class="post__title">Software Engineer · TrustLogix <small>(contract through RandomTrees)</small></span>
+              <span class="post__sum">Leading Trust AI: authorization and an AI Agent Gateway that secure enterprise AI agents.</span>
+            </summary>
+            <div class="post__body">
+              <p class="post__mood">Current mood: 🔒 secure</p>
+              <ul>
+                <li>Leading architecture and development of <strong>Trust AI</strong>, an enterprise platform that secures AI agents across MCP servers, apps, tools and data sources.</li>
+                <li>Built centralized, identity-aware authorization with <strong>OPA/Rego</strong> for fine-grained permissions for both users and AI agents.</li>
+                <li>Architected an <strong>AI Agent Gateway</strong> that enforces real-time authorization on tool calls, app access and data.</li>
+                <li>Built <strong>LangChain middleware and SDK integrations</strong> to extend policy enforcement across enterprise architectures.</li>
+                <li>Set up an AI-assisted SDLC with <strong>Claude Code subagents and hooks</strong>, plus DeepEval evaluations and red teaming for sensitive agent workflows.</li>
+                <li>Integrated Power BI role-based access controls, cutting manual configuration effort by <strong>40%</strong>.</li>
+              </ul>
+              <p class="chips"><span>Java</span><span>Spring Boot</span><span>Python</span><span>C#</span><span>FastMCP</span><span>FastAPI</span><span>AWS</span></p>
+            </div>
+          </details>
+
+          <details class="post">
+            <summary>
+              <span class="post__date">May 2023 – Present</span>
+              <span class="post__title">Data Engineer · RandomTrees Data &amp; AI Innovation</span>
+              <span class="post__sum">Spark2Snowpark automation and SAP HANA → Snowflake migrations.</span>
+            </summary>
+            <div class="post__body">
+              <p class="post__mood">Current mood: ❄️ chill (it's Snowflake)</p>
+              <ul>
+                <li>Contributed to <strong>Spark2Snowpark</strong>, which automates converting Spark code to Snowpark.</li>
+                <li>Migrated data from SAP HANA to Snowflake, moving hundreds of GB a day with external stages, result caching, transient tables and RBAC.</li>
+              </ul>
+              <p class="chips"><span>Snowflake</span><span>Snowpark</span><span>SAP HANA</span><span>SnapLogic</span><span>Python</span></p>
+            </div>
+          </details>
+
+          <details class="post">
+            <summary>
+              <span class="post__date">Apr 2022 – Jun 2023</span>
+              <span class="post__title">Student Researcher · KorfLab, UC Davis</span>
+              <span class="post__sum">Bioinformatics demo programs and Snakemake validation pipelines.</span>
+            </summary>
+            <div class="post__body">
+              <p class="post__mood">Current mood: 🧬 curious</p>
+              <ul>
+                <li>Wrote demo programs for bioinformatics challenges in several languages.</li>
+                <li>Built test harnesses and <strong>Snakemake</strong> pipelines to automate validation.</li>
+              </ul>
+              <p class="chips"><span>Python</span><span>Perl</span><span>Go</span><span>C</span><span>Snakemake</span></p>
+            </div>
+          </details>
+
+          <details class="post">
+            <summary>
+              <span class="post__date">Oct 2021 – Sep 2022</span>
+              <span class="post__title">Full Stack Developer · CodeLab</span>
+              <span class="post__sum">Cut AggieExplorer page load times by 70%.</span>
+            </summary>
+            <div class="post__body">
+              <p class="post__mood">Current mood: ⚡ speedy</p>
+              <ul>
+                <li>Cut AggieExplorer page load times by <strong>70%</strong> through MongoDB optimizations.</li>
+                <li>Shipped UI updates in React, CSS and HTML.</li>
+              </ul>
+              <p class="chips"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></p>
+            </div>
+          </details>
+
+          <details class="post">
+            <summary>
+              <span class="post__date">Aug – Sep 2021</span>
+              <span class="post__title">ML / AI Intern · Algonomy</span>
+              <span class="post__sum">Product-attribute extraction on a 2.2M-record dataset.</span>
+            </summary>
+            <div class="post__body">
+              <p class="post__mood">Current mood: 🤓 learning</p>
+              <ul>
+                <li>Built and refined a model to extract product attributes from descriptions in a 2.2-million-record dataset.</li>
+              </ul>
+              <p class="chips"><span>Python</span><span>TensorFlow Keras</span><span>scikit-learn</span><span>pandas</span></p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <nav class="webring" aria-label="The Builders' Webring">
+        <a href="https://en.wikipedia.org/wiki/Beaver" target="_blank" rel="noopener" title="Beavers, nature's original builders (Wikipedia)">◀ prev</a>
+        <span>🦫 <strong>The Builders' Webring</strong> 🤖</span>
+        <a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener" title="Attention Is All You Need (2017): the Transformer paper behind modern AI">next ▶</a>
+      </nav>
+      <div class="buttons88" aria-hidden="true">
+        <span class="b88 b88--wood">🦫 BEAVER<br>POWERED</span>
+        <span class="b88 b88--lime">WEB 2.0<br>★ BETA ★</span>
+        <span class="b88 b88--dark">NO<br>TRACKERS</span>
+      </div>
+      <p>© 2026 Sreeram Sandrapati · Built with HTML, CSS and a lot of twigs · Best viewed at 1024×768 or bigger</p>
+    </footer>
+  </div>
+
+  <!-- the river that runs under the lodge (and the dam you build) -->
+  <div class="river" aria-hidden="true">
+    <div class="river__wave river__wave--3"></div>
+    <div class="river__log river__log--a"></div>
+    <div class="river__log river__log--b"></div>
+    <div class="river__dam" id="riverDam"><i></i><i></i><i></i><i></i><i></i><img src="favicon.svg" alt="" class="river__beaver"></div>
+    <div class="river__wave river__wave--2"></div>
+    <div class="river__wave river__wave--1"></div>
+  </div>
+
+  <!-- the guestbook is decorative: signing pops a fake Windows XP error -->
+  <dialog class="xp" id="gbDialog" aria-labelledby="gbTitle" aria-describedby="gbMsg">
+    <form method="dialog">
+      <div class="xp__bar">
+        <span class="xp__title" id="gbTitle"><img src="favicon.svg" alt="" width="14" height="14"> Guestbook.exe</span>
+        <button class="xp__x" value="close" aria-label="Close">✕</button>
+      </div>
+      <div class="xp__body">
+        <span class="xp__icon" aria-hidden="true">⚠️</span>
+        <p id="gbMsg"><strong>The guestbook beaver is out gathering sticks.</strong><br>Signing is closed for dam repairs. 🪵</p>
+      </div>
+      <div class="xp__btns">
+        <button class="xp__btn" value="ok" autofocus>OK</button>
+        <a class="xp__btn" href="mailto:ssandrapati477@gmail.com?subject=Hi%20from%20your%20Lodge">Email Sreeram instead</a>
+      </div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

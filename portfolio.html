@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sreeram Sandrapati · AI Engineer · Portfolio</title>
+  <meta name="description" content="Sreeram Sandrapati, AI engineer who builds agentic systems and resilient platforms: AI agents, MCP, authorization and AI agent gateways. Projects, experience and resume.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top"><img src="favicon.svg" alt="" width="28" height="28"><span>Sreeram Sandrapati</span></a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="index.html">Home</a>
+        <a class="nav__fun" href="pond.html">Explore the pond →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Sreeram Sandrapati</h1>
+      <p class="hero__role">AI Engineer · Agentic systems &amp; resilient platforms</p>
+      <p class="hero__lede">I build agentic systems and the resilient platforms that let AI agents do real work, safely.</p>
+      <div class="hero__links">
+        <a class="btn btn--primary" href="Sreeram_Sandrapati_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a class="btn" href="https://github.com/sreeram12" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/ssandrapati477" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="mailto:ssandrapati477@gmail.com">Email</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>Software Engineer, TrustLogix</dd></div>
+        <div><dt>Focus</dt><dd>Agentic systems, MCP, OPA/Rego</dd></div>
+        <div><dt>Education</dt><dd>B.S. Computer Science, UC Davis</dd></div>
+        <div><dt>Certified</dt><dd>GCP Pro Data Engineer · AWS Data Engineer</dd></div>
+      </dl>
+    </section>
+
+    <section class="section container about" id="about" aria-labelledby="about-h">
+      <p class="eyebrow">01 · About</p>
+      <h2 id="about-h">About</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>I'm an AI engineer who works hands-on with <strong>AI agents</strong> and builds <strong>agentic systems</strong>: agents that call real tools, touch real data and have to get it right every time.</p>
+          <p>I'm drawn to <strong>hard problems</strong>, the kind where reliability, security and scale all matter at once, and I like building <strong>resilient platforms</strong> that hold up in production. At TrustLogix I'm leading the architecture of Trust AI, an enterprise platform that secures AI agents across MCP servers, applications, tools and data sources.</p>
+        </div>
+        <ul class="about__focus">
+          <li><h3>Agentic systems</h3><p>MCP servers, LangChain middleware and agent workflows with evals and red teaming built in.</p></li>
+          <li><h3>Hard problems</h3><p>Real-time authorization decisions for agents, ray-cast sun scoring, time-boxed route planning.</p></li>
+          <li><h3>Resilient platforms</h3><p>Identity-aware policy with OPA/Rego, an AI Agent Gateway and data pipelines moving hundreds of GB a day.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container" id="work" aria-labelledby="work-h">
+      <p class="eyebrow">02 · Selected work</p>
+      <h2 id="work-h">Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <a class="project__shot" href="https://flarelens.vercel.app" target="_blank" rel="noopener"><img src="img/flarelens.jpg" width="800" height="450" alt="FlareLens: health dashboard with a stability score" loading="lazy"></a>
+          <div class="project__body">
+            <h3>FlareLens</h3>
+            <p class="project__kind">Voice-first health companion for Crohn's &amp; IBD</p>
+            <ul>
+              <li>Talk, snap or type to log; Grok handles transcription, vision and chat</li>
+              <li>Personal baselines flag drift toward a flare; daily stability score with reasons</li>
+              <li>FHIR medical-records sync, a scheduled background analyst, doctor-ready reports</li>
+            </ul>
+            <p class="tags"><span>Next.js 16</span><span>TypeScript</span><span>Vercel AI Gateway</span><span>Neon Postgres</span><span>FHIR</span></p>
+            <p class="project__links"><a href="https://flarelens.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/sreeram12/FlareLens" target="_blank" rel="noopener">Code ↗</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://valayam.vercel.app" target="_blank" rel="noopener"><img src="img/valayam.jpg" width="800" height="450" alt="Valayam: loop route planner over a map of San Francisco" loading="lazy"></a>
+          <div class="project__body">
+            <h3>Valayam</h3>
+            <p class="project__kind">Time-boxed city loop planner</p>
+            <ul>
+              <li>Plans return-to-start loops that fit an exact time budget (45 min – 6 h)</li>
+              <li>Scores routes on interests, pace, real hills, weather and opening hours</li>
+              <li>18 cities, 8 languages; runs entirely in the browser with no backend</li>
+            </ul>
+            <p class="tags"><span>React</span><span>TypeScript</span><span>MapLibre</span><span>OSRM</span><span>Open-Meteo</span></p>
+            <p class="project__links"><a href="https://valayam.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/sreeram12/Valayam" target="_blank" rel="noopener">Code ↗</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://www.sfsunsetfinder.com" target="_blank" rel="noopener"><img src="img/sunscout.jpg" width="800" height="450" alt="Sun Scout SF: 3D map of San Francisco with scored sun spots" loading="lazy"></a>
+          <div class="project__body">
+            <h3>Sun Scout SF</h3>
+            <p class="project__kind">Real-time sun-view ranking on a 3D map</p>
+            <ul>
+              <li>Ranks 600+ San Francisco venues by sun-view quality as the sun moves</li>
+              <li>Ray-casts toward the sun through building footprints and terrain elevation</li>
+              <li>Blends live cloud cover across 12 SF microclimate zones into each score</li>
+            </ul>
+            <p class="tags"><span>React</span><span>Mapbox GL</span><span>Turf.js</span><span>SunCalc</span><span>Vite</span></p>
+            <p class="project__links"><a href="https://www.sfsunsetfinder.com" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/sreeram12/sf-sunset-finder" target="_blank" rel="noopener">Code ↗</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="experience" aria-labelledby="exp-h">
+      <p class="eyebrow">03 · Experience</p>
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="timeline__when">Jan 2025 – Present</div>
+          <div class="timeline__what">
+            <h3>Software Engineer · TrustLogix <span>(contract through RandomTrees)</span></h3>
+            <ul>
+              <li>Leading architecture and development of <strong>Trust AI</strong>, an enterprise platform securing AI agents across MCP servers, applications, tools and data sources.</li>
+              <li>Built centralized, identity-aware authorization with <strong>OPA/Rego</strong> for fine-grained permission evaluation for users and AI agents.</li>
+              <li>Architected an <strong>AI Agent Gateway</strong> enforcing real-time authorization for tool execution, application access and data interactions.</li>
+              <li>Developed <strong>LangChain middleware and SDK integrations</strong> extending policy enforcement across enterprise architectures and deployment models.</li>
+              <li>Built an AI-assisted SDLC framework with Claude Code, subagents and hooks; added DeepEval evaluations and red teaming for sensitive agent workflows.</li>
+              <li>Integrated Power BI role-based access controls, reducing manual configuration effort by 40%.</li>
+            </ul>
+            <p class="tags"><span>Java</span><span>Spring Boot</span><span>Python</span><span>C#</span><span>FastMCP</span><span>FastAPI</span><span>AWS</span></p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">May 2023 – Present</div>
+          <div class="timeline__what">
+            <h3>Data Engineer · RandomTrees Data &amp; AI Innovation</h3>
+            <ul>
+              <li>Contributed to <strong>Spark2Snowpark</strong>, automating conversion of Spark code to Snowpark.</li>
+              <li>Migrated data from SAP HANA to Snowflake, moving hundreds of GB daily using external stages, result caching, resource monitoring, transient tables and RBAC.</li>
+            </ul>
+            <p class="tags"><span>Snowflake</span><span>Snowpark</span><span>SAP HANA</span><span>SnapLogic</span><span>Python</span></p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">Apr 2022 – Jun 2023</div>
+          <div class="timeline__what">
+            <h3>Undergraduate Student Researcher · KorfLab, UC Davis</h3>
+            <ul>
+              <li>Developed demonstration programs for bioinformatics challenges across multiple languages.</li>
+              <li>Built test harnesses and Snakemake pipelines for automated validation.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">Oct 2021 – Sep 2022</div>
+          <div class="timeline__what">
+            <h3>Full Stack Developer · CodeLab</h3>
+            <ul>
+              <li>Reduced AggieExplorer page load times by 70% through MongoDB optimizations; shipped React UI updates.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">Aug – Sep 2021</div>
+          <div class="timeline__what">
+            <h3>Machine Learning / AI Intern · Algonomy</h3>
+            <ul>
+              <li>Built and evaluated models to extract product attributes from descriptions in a 2.2M-record dataset.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section container" aria-labelledby="skills-h">
+      <p class="eyebrow">04 · Skills</p>
+      <h2 id="skills-h">Skills</h2>
+      <div class="skills">
+        <div><h3>AI &amp; agents</h3><p>MCP · FastMCP · LangChain · Google ADK · AI Agent Gateways · DeepEval · Claude Code</p></div>
+        <div><h3>Security</h3><p>Open Policy Agent · Rego · RBAC · identity-aware authorization</p></div>
+        <div><h3>Languages</h3><p>Java · Python · C# · Go · Rust · SQL · TypeScript</p></div>
+        <div><h3>Platforms</h3><p>Spring Boot · FastAPI · .NET · AWS · GCP · Snowflake · Spark</p></div>
+      </div>
+    </section>
+
+    <section class="section container contact" id="contact" aria-labelledby="contact-h">
+      <p class="eyebrow">05 · Contact</p>
+      <h2 id="contact-h">Let's talk</h2>
+      <p>Building AI agents that need to be safe in production? I'd like to hear about it.</p>
+      <div class="hero__links">
+        <a class="btn btn--primary" href="mailto:ssandrapati477@gmail.com">ssandrapati477@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/ssandrapati477" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/sreeram12" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 Sreeram Sandrapati</p>
+    <p>Prefer something more fun? <a href="pond.html">Explore the 3D pond</a> or <a href="lodge.html">visit the Lodge</a></p>
+  </footer>
+</body>
+</html>
